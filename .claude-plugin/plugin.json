@@ -1,0 +1,8 @@
+{
+  "name": "my-skills",
+  "description": "My coding skills",
+  "skills": [
+    "./skills/my-skills/mattpocock/engineering",
+    "./skills/my-skills/mattpocock/productivity"
+  ]
+}

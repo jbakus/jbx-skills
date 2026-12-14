@@ -1,0 +1,9 @@
+{
+  "$schema": "https://antigravity.google/schemas/v1/plugin.json",
+  "name": "my-skills",
+  "description": "My coding skills",
+  "skills": [
+    "./skills/my-skills/mattpocock/engineering",
+    "./skills/my-skills/mattpocock/productivity"
+  ]
+}

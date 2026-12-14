@@ -1,7 +1,7 @@
 {
-  "name": "jbx-skills",
+  "name": "my-skills",
   "owner": { "name": "Jan Bakus" },
   "plugins": [
-    { "name": "jbx-skills", "source": "./plugins/my-skills", "description": "My coding skills" }
+    { "name": "my-skills", "source": "./", "description": "My coding skills" }
   ]
 }
